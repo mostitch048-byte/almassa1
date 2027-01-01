@@ -1144,6 +1144,16 @@
             .modal-content { width: 94vw !important; max-width: 94vw !important; max-height: 92vh; padding: 16px; }
             #custom-msg-modal .modal-content { width: 90vw !important; }
             .bp-in { width: 90px; }
+
+            /* إصلاحات: أسماء المنتجات، نموذج المنصرفات، التمرير في الجداول الطويلة */
+            .product-card { height: auto; min-height: 112px; overflow: visible; }
+            .product-card > * { flex-shrink: 0; }
+            .product-name { height: auto; min-height: 2.6em; max-height: 2.6em; width: 100%; }
+            .table-view { overflow-x: hidden; }
+            .data-table { flex-shrink: 0; }
+            .expense-form { grid-template-columns: minmax(0, 1fr); }
+            .expense-form > * { min-width: 0; }
+            .expense-form input, .expense-form select, .expense-form button { width: 100%; min-width: 0; max-width: 100%; }
         }
     </style>
 
